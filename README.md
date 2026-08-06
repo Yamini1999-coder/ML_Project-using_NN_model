@@ -1,4 +1,4 @@
-**Project Title: Forest Fire Area Prediction using Neural Networks**
+# Project Title: Forest Fire Area Prediction using Neural Networks
 
 **Overview**
 This project focuses on predicting the burned area of forest fires using a Neural Network (NN) model. Leveraging historical forest fire data, the model aims to learn complex relationships between various environmental factors and the resulting fire damage. The goal is to develop a predictive tool that can assist in fire prevention strategies and resource allocation.
